@@ -45,13 +45,7 @@
     "sinon": "^17.0.1",
     "uuid": "^14.0.3"
   },
-  "overrides": {
-    "got": "^12.0.0",
-    "mocha": {
-      "serialize-javascript": "7.0.4"
-    }
-  },
   "engines": {
-    "node": ">=18.0.0"
+    "node": ">=22.0.0"
   }
 }
